@@ -1,0 +1,12 @@
+[12/08/26, 22:34:36] ~ Tereza Cristina Carvalho: Pessoal
+[12/08/26, 22:34:41] ~ Tereza Cristina Carvalho: Boa noite!
+[12/08/26, 22:35:02] ~ Tereza Cristina Carvalho: Para as apresentações, seguem orientações gerais
+[12/08/26, 22:35:13] ~ Tereza Cristina Carvalho: Slide 1 - capa
+[12/08/26, 22:35:38] ~ Tereza Cristina Carvalho: Slide 2 - visão geral dos laboratórios de pesquisa
+[12/08/26, 22:36:42] ~ Tereza Cristina Carvalho: Slide 3 - Tabela de QoS dos laboratórios de pesquisa e outras atividades
+[12/08/26, 22:37:29] ~ Tereza Cristina Carvalho: Slide 4 - Cabeamento horizontal
+[12/08/26, 22:37:52] ~ Tereza Cristina Carvalho: Slide 5 - Cabeamento vertical
+[12/08/26, 22:38:11] ~ Tereza Cristina Carvalho: Slide 6 - cabeamento do Campus
+[12/08/26, 22:38:37] ~ Tereza Cristina Carvalho: Slide 7 - projeto lógico das redes locais - topologia, vlans
+[12/08/26, 22:39:21] ~ Tereza Cristina Carvalho: Slide 8 - projeto lógico da rede Man/wan
+[12/08/26, 22:39:44] ~ Tereza Cristina Carvalho: Slide 9 - solução de segurança

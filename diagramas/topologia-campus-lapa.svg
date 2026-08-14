@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1320" viewBox="0 0 1800 1320">
+<rect width="1800" height="1320" fill="#ffffff"/>
+<text x="30" y="44" font-family="Helvetica, Arial, sans-serif" font-size="25" fill="#0f172a" text-anchor="start" font-weight="bold">Topologia da Rede — Campus Lapa · Escola de Engenharia de Computação</text>
+<text x="30" y="72" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal">PCS3724 Redes II · Etapa 5 — projeto físico-lógico da rede local · 468 pontos cabeados · 427 portas ativas · 31 switches</text>
+<text x="30" y="108" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="bold" letter-spacing="1.6">CAMADA DE ACESSO — LOCAIS TÉCNICOS DE ANDAR</text>
+<rect x="30" y="122" width="400" height="292" rx="7" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="46" y="148" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold">PRÉDIO ADMINISTRATIVO</text>
+<text x="46" y="167" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">5 andares · 5 locais técnicos · IPv4</text>
+<rect x="44" y="182" width="372" height="66" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<text x="56" y="201" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="bold">Andar 1 · térreo · sala de equipamentos do prédio</text>
+<text x="56" y="218" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">20 micros · 1 AP · 1 impressora</text>
+<text x="56" y="237" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">1 × Switch acesso 24p PoE+ · 1000BASE-T</text>
+<rect x="44" y="254" width="372" height="66" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<text x="56" y="273" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="bold">Andares 2–5 · 20 funcionários/andar</text>
+<text x="56" y="290" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">80 micros · 4 APs · 4 impressoras</text>
+<text x="56" y="309" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">4 × Switch acesso 24p PoE+ · 1000BASE-T</text>
+<text x="414" y="402" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="end" font-weight="bold">110 portas ativas · 120 instaladas</text>
+<rect x="450" y="122" width="440" height="292" rx="7" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="466" y="148" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold">PRÉDIO ACADÊMICO 1 — GRADUAÇÃO</text>
+<text x="466" y="167" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">Térreo + 6 andares · 7 locais técnicos · IPv4</text>
+<rect x="464" y="182" width="412" height="66" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<text x="476" y="201" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="bold">Térreo · Pós-graduação · 5 salas</text>
+<text x="476" y="218" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">5 micros · 2 APs · 1 impressora</text>
+<text x="476" y="237" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">1 × Switch acesso 16p PoE+ · 1000BASE-T</text>
+<rect x="464" y="254" width="412" height="66" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<text x="476" y="273" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="bold">Andares 1,2,3,5,6 · 20 salas de aula</text>
+<text x="476" y="290" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">20 micros · 20 APs · 5 impressoras</text>
+<text x="476" y="309" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">5 × Switch acesso 16p PoE+ · 1000BASE-T</text>
+<rect x="464" y="326" width="412" height="66" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<text x="476" y="345" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="bold">Andar 4 · 4 laboratórios de ensino</text>
+<text x="476" y="362" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">80 micros · 2 APs · 1 impressora</text>
+<text x="476" y="381" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">2 × Switch acesso 48p PoE+ · 1000BASE-T</text>
+<text x="874" y="402" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="end" font-weight="bold">136 portas ativas · 192 instaladas</text>
+<rect x="910" y="122" width="440" height="292" rx="7" fill="#f8fafc" stroke="#b45309" stroke-width="2.2"/>
+<text x="926" y="148" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold">PRÉDIO ACADÊMICO 2 — PESQUISA E EXTENSÃO</text>
+<text x="926" y="167" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#b45309" text-anchor="start" font-weight="bold">Térreo + 2 andares · 3 locais técnicos · IPv6 NATIVO</text>
+<rect x="924" y="182" width="412" height="66" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<text x="936" y="201" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="bold">Térreo · 5 salas de aula</text>
+<text x="936" y="218" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">5 micros · 5 APs · 1 impressora</text>
+<text x="936" y="237" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">1 × Switch acesso 16p PoE+ · 1000BASE-T</text>
+<rect x="924" y="254" width="412" height="66" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<text x="936" y="273" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="bold">1º andar · 5 salas de docentes</text>
+<text x="936" y="290" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">15 micros · 5 servidores · 2 APs · 1 impr.</text>
+<text x="936" y="309" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">1 × Switch acesso 24p PoE+ · 1000BASE-T</text>
+<rect x="924" y="326" width="412" height="66" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="936" y="345" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="bold">2º andar · 4 LABORATÓRIOS DE PESQUISA</text>
+<text x="936" y="362" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">80 pontos · 2 APs · 1 impressora</text>
+<text x="936" y="381" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b45309" text-anchor="start" font-weight="bold">2 × Switch acesso 48p · 10GBASE-T · CAT 6A</text>
+<text x="1334" y="402" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="end" font-weight="bold">117 portas ativas · 136 instaladas</text>
+<rect x="1370" y="122" width="400" height="292" rx="7" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="1386" y="148" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold">BIBLIOTECA</text>
+<text x="1386" y="167" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">Térreo + 1 andar · 2 locais técnicos · IPv4</text>
+<rect x="1384" y="182" width="372" height="66" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<text x="1396" y="201" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="bold">Térreo · Administração + consulta</text>
+<text x="1396" y="218" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">24 micros · 3 APs · 1 impressora</text>
+<text x="1396" y="237" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">1 × Switch acesso 48p PoE+ · 1000BASE-T</text>
+<rect x="1384" y="254" width="372" height="66" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<text x="1396" y="273" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f172a" text-anchor="start" font-weight="bold">1º andar · Baias de consulta</text>
+<text x="1396" y="290" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">10 micros · 3 APs · 1 impressora</text>
+<text x="1396" y="309" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">1 × Switch acesso 16p PoE+ · 1000BASE-T</text>
+<text x="1754" y="402" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="end" font-weight="bold">42 portas ativas · 64 instaladas</text>
+<line x1="230.0" y1="414" x2="230.0" y2="470" stroke="#0284c7" stroke-width="3.0" stroke-linecap="round"/>
+<line x1="670.0" y1="414" x2="670.0" y2="470" stroke="#0284c7" stroke-width="3.0" stroke-linecap="round"/>
+<line x1="1130.0" y1="414" x2="1130.0" y2="470" stroke="#0284c7" stroke-width="3.0" stroke-linecap="round"/>
+<line x1="1570.0" y1="414" x2="1570.0" y2="470" stroke="#0284c7" stroke-width="3.0" stroke-linecap="round"/>
+<text x="30" y="442" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0284c7" text-anchor="start" font-weight="bold">BACKBONE VERTICAL</text>
+<text x="30" y="457" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="start" font-weight="normal">13 lances · OM4 12F</text>
+<text x="30" y="471" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="start" font-weight="normal">2 fibras ativas · shaft</text>
+<text x="30" y="505" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="bold" letter-spacing="1.6">CAMADA DE DISTRIBUIÇÃO — SALA DE EQUIPAMENTOS DO TÉRREO</text>
+<rect x="75.0" y="518" width="310" height="68" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="230.0" y="544" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Switch Distribuição L3 · 24p SFP+</text>
+<text x="230.0" y="564" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle" font-weight="normal">roteamento inter-VLAN (SVI) · 802.1Q · OSPF</text>
+<rect x="515.0" y="518" width="310" height="68" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="670.0" y="544" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Switch Distribuição L3 · 24p SFP+</text>
+<text x="670.0" y="564" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle" font-weight="normal">roteamento inter-VLAN (SVI) · 802.1Q · OSPF</text>
+<rect x="975.0" y="518" width="310" height="68" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="1130.0" y="544" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Switch Distribuição L3 · 24p SFP+</text>
+<text x="1130.0" y="564" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle" font-weight="normal">roteamento inter-VLAN (SVI) · 802.1Q · OSPF</text>
+<rect x="1415.0" y="518" width="310" height="68" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="1570.0" y="544" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Switch Distribuição L3 · 24p SFP+</text>
+<text x="1570.0" y="564" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle" font-weight="normal">roteamento inter-VLAN (SVI) · 802.1Q · OSPF</text>
+<line x1="230.0" y1="586" x2="230.0" y2="634" stroke="#1d4ed8" stroke-width="3.0" stroke-linecap="round"/>
+<line x1="670.0" y1="586" x2="670.0" y2="634" stroke="#1d4ed8" stroke-width="3.0" stroke-linecap="round"/>
+<line x1="1130.0" y1="586" x2="1130.0" y2="634" stroke="#1d4ed8" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="1570.0" y1="586" x2="1570.0" y2="634" stroke="#1d4ed8" stroke-width="3.0" stroke-linecap="round"/>
+<text x="239.0" y="603" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#1d4ed8" text-anchor="start" font-weight="bold">30 m</text>
+<text x="679.0" y="603" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#1d4ed8" text-anchor="start" font-weight="bold">40 m</text>
+<text x="1139.0" y="603" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#1d4ed8" text-anchor="start" font-weight="bold">110 m</text>
+<text x="1579.0" y="603" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#1d4ed8" text-anchor="start" font-weight="bold">160 m</text>
+<text x="1139.0" y="630" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#b45309" text-anchor="start" font-weight="bold">2 × 10G LAG</text>
+<line x1="230.0" y1="634" x2="1570.0" y2="634" stroke="#1d4ed8" stroke-width="4.0" stroke-linecap="round"/>
+<text x="30" y="604" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1d4ed8" text-anchor="start" font-weight="bold">BACKBONE DE CAMPUS</text>
+<text x="30" y="618" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="start" font-weight="normal">4 rotas subterrâneas</text>
+<text x="30" y="632" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="start" font-weight="normal">em estrela · OS2 12F</text>
+<text x="30" y="676" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="bold" letter-spacing="1.6">CAMADA DE NÚCLEO — PRÉDIO DATA CENTER</text>
+<rect x="30" y="690" width="1180" height="336" rx="7" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="46" y="714" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold">PRÉDIO DATA CENTER</text>
+<text x="46" y="732" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">vão livre sem divisórias · piso elevado · infraestrutura virtualizada</text>
+<rect x="330" y="746" width="250" height="62" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="455" y="771" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="bold">Core L3 #1 · 24p SFP+</text>
+<text x="455" y="790" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle" font-weight="normal">VRRP · OSPF · DiffServ</text>
+<rect x="650" y="746" width="250" height="62" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="775" y="771" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="bold">Core L3 #2 · 24p SFP+</text>
+<text x="775" y="790" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle" font-weight="normal">VRRP · OSPF · DiffServ</text>
+<line x1="580" y1="777" x2="650" y2="777" stroke="#6d28d9" stroke-width="3.0" stroke-linecap="round"/>
+<line x1="455" y1="634" x2="455" y2="746" stroke="#1d4ed8" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="775" y1="634" x2="775" y2="746" stroke="#1d4ed8" stroke-width="3.4" stroke-linecap="round"/>
+<rect x="330" y="824" width="570" height="50" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="615.0" y="846" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="bold">2 × Spine · 16p 40/100GbE</text>
+<text x="615.0" y="864" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle" font-weight="normal">malha leaf-spine do Data Center</text>
+<rect x="330" y="888" width="570" height="50" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="615.0" y="910" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">2 × Leaf · 48p 10GBASE-T / SFP+</text>
+<text x="615.0" y="928" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle" font-weight="normal">F/UTP CAT 6A blindado até o cluster</text>
+<rect x="330" y="952" width="570" height="62" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="615" y="973" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">14 VMs institucionais · Cluster HPC CPU/GPU (Lab 02)</text>
+<text x="615" y="991" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="normal">Intranet 4 · Adm. escolares 3 · BD 2 · Desenvolvimento 5</text>
+<text x="615" y="1006" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="normal">Edge Cloud Kubernetes (Lab 04) · brokers MQTT/CoAP</text>
+<line x1="455" y1="808" x2="455" y2="824" stroke="#6d28d9" stroke-width="3.0" stroke-linecap="round"/>
+<line x1="775" y1="808" x2="775" y2="824" stroke="#6d28d9" stroke-width="3.0" stroke-linecap="round"/>
+<line x1="615" y1="874" x2="615" y2="888" stroke="#6d28d9" stroke-width="3.0" stroke-linecap="round"/>
+<line x1="615" y1="938" x2="615" y2="952" stroke="#0891b2" stroke-width="3.0" stroke-linecap="round"/>
+<rect x="48" y="746" width="260" height="76" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>
+<text x="178" y="768" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">CPD · Operação</text>
+<text x="178" y="786" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle" font-weight="normal">20 micros · 1 AP · 1 impressora</text>
+<text x="178" y="804" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1 × Switch 24p · 1000BASE-T</text>
+<line x1="308" y1="784" x2="330" y2="784" stroke="#94a3b8" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="920" y="746" width="272" height="250" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="1056" y="768" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">NFVs — funções virtualizadas</text>
+<text x="940" y="794" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="normal">▪ vFirewall / NGFW</text>
+<text x="940" y="821" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="normal">▪ Gateway NAT64 + DNS64</text>
+<text x="940" y="848" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="normal">▪ Controladora Wi-Fi (WLC)</text>
+<text x="940" y="875" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="normal">▪ Controlador SDN (ONOS)</text>
+<text x="940" y="902" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="normal">▪ IDS/IPS out-of-band</text>
+<text x="940" y="929" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="normal">▪ vRouter · vLoad Balancer</text>
+<text x="940" y="956" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="normal">▪ DHCP · DNS · RADIUS</text>
+<line x1="900" y1="777" x2="920" y2="777" stroke="#6d28d9" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="1240" y="690" width="530" height="336" rx="7" fill="#f8fafc" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1256" y="714" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="bold">WIRELESS E IoT DO CAMPUS</text>
+<text x="1256" y="732" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">jardins internos ≈ 6.400 m² · cobertura interna · sensores</text>
+<rect x="1256" y="746" width="498" height="60" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>
+<text x="1270" y="770" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0369a1" text-anchor="start" font-weight="bold">1 × Switch de fibra 16p SFP</text>
+<text x="1270" y="788" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="start" font-weight="normal">rack dedicado no Data Center</text>
+<rect x="1256" y="814" width="498" height="60" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/>
+<text x="1270" y="838" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f766e" text-anchor="start" font-weight="bold">8 × AP externo 802.11ax</text>
+<text x="1270" y="856" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="start" font-weight="normal">postes de 4 m · fibra + conversor + PoE · jardins</text>
+<rect x="1256" y="882" width="498" height="60" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/>
+<text x="1270" y="906" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f766e" text-anchor="start" font-weight="bold">45 × AP interno 802.11ax PoE+</text>
+<text x="1270" y="924" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="start" font-weight="normal">todos os prédios · rádio BT5 integrado (Lab 04)</text>
+<rect x="1256" y="950" width="498" height="60" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/>
+<text x="1270" y="974" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0f766e" text-anchor="start" font-weight="bold">Gateways LoRaWAN / NB-IoT</text>
+<text x="1270" y="992" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="start" font-weight="normal">estações base nos tetos · Fog Computing (Lab 04)</text>
+<line x1="1290" y1="690" x2="1290" y2="634" stroke="#1d4ed8" stroke-width="3.0" stroke-linecap="round"/>
+<text x="1300" y="672" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#1d4ed8" text-anchor="start" font-weight="bold">10G SFP</text>
+<text x="30" y="1058" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="bold" letter-spacing="1.6">BORDA DO CAMPUS E CONEXÃO WAN/MAN — detalhamento na Etapa 6</text>
+<rect x="430" y="1072" width="420" height="84" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="2.0"/>
+<text x="640" y="1097" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">3 × Roteador de Borda + NGFW (NFV)</text>
+<text x="640" y="1115" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="normal">CE-LAPA-01 + CE-LAPA-02 (VRRP) · RTR-INTL-01 (internacional)</text>
+<text x="640" y="1131" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="normal">BGP · DiffServ · NAT/PAT · dual-stack IPv4/IPv6</text>
+<text x="640" y="1147" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="normal">tráfego administrativo e acadêmico comum</text>
+<line x1="620" y1="1026" x2="620" y2="1072" stroke="#6d28d9" stroke-width="3.4" stroke-linecap="round"/>
+<text x="630" y="1052" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#6d28d9" text-anchor="start" font-weight="bold">2 × 10G</text>
+<rect x="1180" y="1072" width="590" height="84" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2.0" stroke-dasharray="8 5"/>
+<text x="1475" y="1099" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#ea580c" text-anchor="middle" font-weight="bold">SCIENCE DMZ — caminho de baixo atraso</text>
+<text x="1475" y="1118" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle" font-weight="normal">sem firewall stateful · ACL sem estado em hardware</text>
+<text x="1475" y="1136" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="normal">IDS passivo out-of-band · atende à Premissa 2d</text>
+<polyline points="1285,552.0 1222,552.0 1222,1072" fill="none" stroke="#ea580c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<text x="1214" y="880" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#ea580c" text-anchor="middle" font-weight="bold" transform="rotate(-90 1214 880)">Labs 01 · 02 · 03 — desvia do firewall stateful</text>
+<rect x="120" y="1196" width="300" height="78" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="270.0" y="1228" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Campus Perdizes</text>
+<text x="270.0" y="1248" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="normal">Adm. e Economia</text>
+<rect x="450" y="1196" width="300" height="78" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="600.0" y="1228" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Campus Vila Mariana</text>
+<text x="600.0" y="1248" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="normal">Artes e Design</text>
+<rect x="780" y="1196" width="260" height="78" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="910.0" y="1228" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Internet</text>
+<text x="910.0" y="1248" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="normal">trânsito comercial</text>
+<rect x="1080" y="1196" width="400" height="78" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="1280.0" y="1228" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">RNP / ANSP → Internet2</text>
+<text x="1280.0" y="1248" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="normal">colaboração internacional · Labs 02 e 03</text>
+<line x1="640" y1="1156" x2="270.0" y2="1196" stroke="#b91c1c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="640" y1="1156" x2="600.0" y2="1196" stroke="#b91c1c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="640" y1="1156" x2="910.0" y2="1196" stroke="#b91c1c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="640" y1="1156" x2="1200" y2="1196" stroke="#b91c1c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1475" y1="1156" x2="1370" y2="1196" stroke="#ea580c" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="9 6"/>
+<text x="30" y="1232" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="bold">Serviços de</text>
+<text x="30" y="1246" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="bold">concessionária</text>
+<text x="30" y="1260" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="start" font-weight="normal">(Etapa 6)</text>
+<line x1="30" y1="1296" x2="60" y2="1296" stroke="#94a3b8" stroke-width="3.2" stroke-linecap="round"/>
+<text x="68" y="1300" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">1000BASE-T · CAT 6</text>
+<line x1="252" y1="1296" x2="282" y2="1296" stroke="#0891b2" stroke-width="3.2" stroke-linecap="round"/>
+<text x="290" y="1300" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">10GBASE-T · CAT 6A blind.</text>
+<line x1="474" y1="1296" x2="504" y2="1296" stroke="#0284c7" stroke-width="3.2" stroke-linecap="round"/>
+<text x="512" y="1300" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">10GBASE-SR · OM4 (vertical)</text>
+<line x1="696" y1="1296" x2="726" y2="1296" stroke="#1d4ed8" stroke-width="3.2" stroke-linecap="round"/>
+<text x="734" y="1300" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">10GBASE-LR · OS2 (campus)</text>
+<line x1="918" y1="1296" x2="948" y2="1296" stroke="#6d28d9" stroke-width="3.2" stroke-linecap="round"/>
+<text x="956" y="1300" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">40/100GbE (spine-leaf)</text>
+<line x1="1140" y1="1296" x2="1170" y2="1296" stroke="#b91c1c" stroke-width="3.2" stroke-linecap="round"/>
+<text x="1178" y="1300" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">WAN · concessionária</text>
+<line x1="1362" y1="1296" x2="1392" y2="1296" stroke="#ea580c" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="9 6"/>
+<text x="1400" y="1300" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">Science DMZ</text>
+<line x1="1584" y1="1296" x2="1614" y2="1296" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="1622" y="1300" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="normal">802.11ax · BT5 · LoRaWAN</text>
+</svg>
